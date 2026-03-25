@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { io } from 'socket.io-client';
 
-const socket = io('https://laughing-lamp-wr57g5r5rj7r2gwrq-3001.app.github.dev');
-
+//const socket = io('https://laughing-lamp-wr57g5r5rj7r2gwrq-3001.app.github.dev');
+const socket = io('https://testing-collab-board-server.onrender.com')
 const COLUMNS = ['To Do', 'In Progress', 'Done'];
 
 const COLUMN_STYLES = {
