@@ -21,11 +21,12 @@ const io = new Server(server, {
 
 // Our board data — 3 columns, few starter cards
 let board = {
-  columns: ['To Do', 'In Progress', 'Done'],
+  columns: ['To Do', 'In Progress', 'In Review', 'Done'],
   cards: [
     { id: '1', title: 'Design the UI',      column: 'To Do'       },
     { id: '2', title: 'Set up Socket.io',   column: 'In Progress' },
-    { id: '3', title: 'Create GitHub repo', column: 'Done'        },
+    { id: '3', title: 'Reviewing the set up', column: 'In Review' },
+    { id: '4', title: 'Create GitHub repo', column: 'Done'        },
   ]
 };
 
